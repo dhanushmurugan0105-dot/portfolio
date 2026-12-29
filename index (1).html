@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dhanush Murugan — Digital Marketer, Chennai</title>
+<meta name="description" content="Digital marketer in Chennai: Meta Ads, Google Ads and SEO.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carrois+Gothic&family=Geist+Mono:wght@500&family=Red+Hat+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:65px}
+:root{--ink:#141414;--body:#474646;--bg:#f8f7f4;--alt:#f3f0ef;--line:#e5e2e1;--border:#c8c6c5;--green:#2f6f4e;--deep:#095133;--mint:#eaf3ea;--head:"Red Hat Display",system-ui,sans-serif;--text:"Carrois Gothic",system-ui,sans-serif;--mono:"Geist Mono",ui-monospace,monospace}
+body{background:var(--bg);color:var(--body);font:400 15px/24px var(--text)}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4,.logo,nav a,.btn,label,.links a,.social a{font-family:var(--head);font-weight:600}
+h1,h2,.card h3{color:var(--ink);font-weight:700}
+h1{font-size:48px;line-height:54px;letter-spacing:-.96px}
+h2{font-size:36px;line-height:44px;letter-spacing:-.54px}
+.mono{font:500 12px/16px var(--mono);letter-spacing:.24px}
+.green{color:var(--green)}
+.wrap{width:100%;max-width:1152px;margin:0 auto;padding-left:24px;padding-right:24px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #78b993;outline-offset:2px}
+
+.site-header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.site-header .bar{height:64px}
+.logo{color:var(--ink);font-size:18px;line-height:24px;letter-spacing:-.45px}
+nav{display:flex;gap:32px;font-size:14px;line-height:20px}
+nav a:hover,.links a:hover{color:var(--green)}
+.menu-btn{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border:1px solid var(--green);border-radius:6px;background:var(--green);color:#fff;font-size:14px;line-height:20px;cursor:pointer}
+.btn:hover{background:var(--deep)}
+.btn:disabled{opacity:.6;cursor:wait}
+.btn-sm{padding:7px 15px}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--border)}
+.btn-ghost:hover{background:var(--alt)}
+
+.hero{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:48px;align-items:center;padding-top:80px;padding-bottom:80px}
+.hero-copy{grid-column:span 7;display:flex;flex-direction:column;align-items:flex-start;gap:24px}
+.pill{background:var(--mint);color:var(--deep);padding:6px 12px;border-radius:999px}
+.lead{font-size:18px;line-height:28px;max-width:632px}
+.actions{display:flex;flex-wrap:wrap;gap:16px;padding-top:4px}
+.visual{grid-column:span 5;background:#fff;border:1px solid var(--border);border-radius:8px;padding:8px}
+.shot{aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:#e9e6e0}
+.shot img{width:100%;height:100%;object-fit:cover}
+.shot.missing{display:grid;place-items:center}
+.shot.missing::after{content:"Add assets/hero.png";font:500 12px var(--mono)}
+figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding:8px 4px 0;letter-spacing:.36px}
+
+.about{background:var(--ink);color:var(--border);padding:80px 0}
+.about-top{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:48px;align-items:start}
+.about h2{grid-column:span 4;color:var(--bg)}
+.about-top p{grid-column:span 8;max-width:632px;font-size:18px;line-height:28px}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;border-top:1px solid #313030;margin-top:48px;padding-top:24px}
+.skill{background:#1c1b1b;border:1px solid #313030;border-radius:8px;padding:24px;font-size:14px;line-height:20px}
+.skill h3{display:flex;align-items:center;gap:8px;color:var(--bg);font-size:18px;line-height:24px;margin-bottom:8px}
+
+.work{padding-top:80px;padding-bottom:80px}
+.section-head{max-width:672px;margin-bottom:48px}
+.section-head p{font-size:18px;line-height:28px;margin-top:8px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{display:flex;flex-direction:column;justify-content:space-between;gap:24px;background:#fff;border:1px solid var(--border);border-radius:8px;padding:32px}
+.tag{color:var(--green)}
+.card h3{font-size:22px;line-height:28px;letter-spacing:-.22px;margin:8px 0 16px}
+.desc{margin-bottom:20px}
+.card h4{color:var(--ink);font-size:14px;line-height:20px;margin-bottom:4px}
+.did{font-size:14px;line-height:20px}
+.result{border-top:1px solid var(--line);padding-top:16px}
+.chip{display:inline-flex;align-items:center;gap:4px;background:var(--mint);color:var(--deep);padding:6px 12px;border-radius:999px}
+
+.contact{background:var(--alt);border-top:1px solid var(--line);padding:80px 0}
+.contact-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:48px;align-items:start}
+.contact-grid>div{grid-column:span 5}
+.contact .lead{margin-top:8px}
+.details{list-style:none;border-top:1px solid var(--line);margin:24px 0 28px;padding-top:8px;display:grid;gap:16px}
+.details li{display:flex;gap:8px;align-items:flex-start}
+.details li>img{margin-top:2px}
+.details li>div{display:flex;flex-direction:column;min-width:0;color:var(--ink);overflow-wrap:anywhere}
+.label{color:var(--body);letter-spacing:.36px}
+.social{display:flex;flex-wrap:wrap;gap:0 16px;margin-top:4px;font-size:14px;line-height:20px}
+.social a{text-decoration:underline}
+form{grid-column:span 7;display:flex;flex-direction:column;align-items:flex-start;gap:24px;background:#fff;border:1px solid var(--border);border-radius:8px;padding:32px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px;width:100%}
+label{display:flex;flex-direction:column;gap:4px;width:100%;min-width:0;color:var(--ink);font-size:14px;line-height:20px}
+input,select,textarea{width:100%;background-color:#fff;border:1px solid var(--border);border-radius:6px;padding:11px 16px;font:400 15px/24px var(--text);color:var(--ink)}
+::placeholder{color:var(--body)}
+select{appearance:none;background:#fff url(assets/select.svg) no-repeat right 8px center;padding-right:40px}
+textarea{min-height:120px;resize:vertical}
+.form-status{font-size:14px;line-height:20px;color:var(--deep)}
+.form-status.error{color:#9b2c2c}
+
+footer{border-top:1px solid var(--line);font-size:14px;line-height:20px}
+footer .bar{padding-top:24px;padding-bottom:24px;flex-wrap:wrap}
+.links{display:flex;gap:24px}
+
+@media (max-width:960px){
+  .hero-copy,.visual,.about h2,.about-top p,.contact-grid>div,form{grid-column:1/-1}
+  .hero,.about-top,.contact-grid{gap:32px}
+  .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cards{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .hero,.about-top,.contact-grid{grid-template-columns:minmax(0,1fr)}
+  .menu-btn{display:block;margin-left:auto;background:none;border:1px solid var(--border);border-radius:6px;padding:6px 12px;font:600 14px var(--head);color:var(--ink)}
+  .talk{display:none}
+  nav{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 24px 16px}
+  nav.open{display:flex}
+  nav a{padding:10px 0}
+  h1{font-size:34px;line-height:42px;letter-spacing:-.6px}
+  h2{font-size:30px;line-height:38px}
+  .hero{padding-top:48px}
+  .hero,.work{padding-bottom:56px}
+  .work{padding-top:56px}
+  .about,.contact{padding:56px 0}
+  .card,form{padding:24px}
+  .chip{border-radius:12px}
+}
+@media (max-width:520px){
+  .skills,.row{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="#top">Dhanush Murugan</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Primary">
+      <a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-sm talk" href="#contact">Let's Talk</a>
+  </div>
+</header>
+<main id="top">
+<section class="wrap hero">
+  <div class="hero-copy">
+    <p class="pill mono">Digital Marketer • Chennai, India</p>
+    <h1>Driving Qualified Leads &amp; Revenue Through Meta Ads, Google Ads &amp; SEO</h1>
+    <p class="lead">I help businesses turn ad spend into measurable growth with data-backed paid campaigns, clean tracking, and search visibility.</p>
+    <div class="actions">
+      <a class="btn" href="#work">View My Projects <img src="assets/arrow-down.svg" width="18" height="18" alt=""></a>
+      <a class="btn btn-ghost" href="#contact">Let's Talk</a>
+    </div>
+  </div>
+  <figure class="visual">
+    <div class="shot"><img src="assets/hero.png" alt="Minimalist editorial desk with laptop showing marketing growth curve and analytics" onerror="this.parentNode.classList.add('missing');this.remove()"></div>
+    <figcaption class="mono"><span>PAID ACQUISITION &amp; ATTRIBUTION</span><span class="green">META • GOOGLE • SEO</span></figcaption>
+  </figure>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-top">
+      <h2>About Me</h2>
+      <p>Hi, I'm Dhanush Murugan—a performance-focused digital marketer who enjoys turning budgets into predictable leads and sales. My core strength is paid acquisition across Meta Ads (Facebook &amp; Instagram lead generation, Instant Forms, WhatsApp click-to-chat funnels, Advantage+ campaigns, and Pixel/CAPI tracking) and Google Ads (Search, Performance Max, and YouTube campaigns built on focused keyword research and negative keyword filtering). Alongside paid media, I handle foundational SEO—on-page optimization, keyword mapping, and search visibility audits—so brands don't rely solely on paid clicks. I'm big on connecting marketing directly to real business outcomes: clean attribution, fast lead-to-CRM handoffs, and continuous creative and audience testing.</p>
+    </div>
+    <div class="skills" id="services">
+<article class="skill"><h3><img src="assets/meta.svg" width="18" height="18" alt="">Meta Ads</h3><p>Lead Gen &amp; Instant Forms, WhatsApp Funnels, Advantage+, Pixel &amp; CAPI</p></article>
+<article class="skill"><h3><img src="assets/google.svg" width="18" height="18" alt="">Google Ads</h3><p>Search, Performance Max, YouTube, Keyword &amp; Negative Keyword Research</p></article>
+<article class="skill"><h3><img src="assets/seo.svg" width="18" height="18" alt="">SEO &amp; Basics</h3><p>On-Page SEO, Keyword Mapping, Google Search Console, Site Audits</p></article>
+<article class="skill"><h3><img src="assets/tracking.svg" width="18" height="18" alt="">Tracking &amp; Tools</h3><p>GA4, Google Sheets, CRM/Webhook Lead Integrations</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="wrap work" id="work">
+  <div class="section-head">
+    <h2>Selected Projects</h2>
+    <p>A look at campaigns I've planned, managed, and optimized across lead generation, retail, and search.</p>
+  </div>
+  <div class="cards">
+<article class="card">
+<div><p class="mono tag">Meta Ads • Lead Generation</p><h3>Real Estate Launch —<br>Meta Lead Gen Funnel</h3><p class="desc">Built and managed full-funnel Meta Instant Form and WhatsApp click-to-chat campaigns with targeted PIN-code audiences to generate high-intent site-visit inquiries.</p><h4>What I Did</h4><p class="did">Audience segmentation, ad copy &amp; creative testing, Pixel tracking, and direct CRM lead integration.</p></div>
+<div class="result"><p class="chip mono"><img src="assets/chip-leads.svg" width="9.55" height="14" alt=""><span>Placeholder: X qualified leads | ₹XX CPL | X% CTR</span></p></div>
+</article>
+<article class="card">
+<div><p class="mono tag">Google Ads • Performance Max</p><h3>Multi-Channel Growth —<br>Google Search &amp; PMax</h3><p class="desc">Structured Search and Performance Max campaigns focused on high-intent buyers, cutting wasted spend through tight keyword grouping and ongoing negative keyword filtering.</p><h4>What I Did</h4><p class="did">Keyword Planner research, ad extensions (sitelinks, callouts, snippets), bid optimization, and conversion tracking.</p></div>
+<div class="result"><p class="chip mono"><img src="assets/chip-cpa.svg" width="9.19" height="14" alt=""><span>Placeholder: X% lower CPA | X conversions | Xx ROAS</span></p></div>
+</article>
+<article class="card">
+<div><p class="mono tag">SEO • Search Console</p><h3>On-Page SEO &amp; Digital Audit</h3><p class="desc">Conducted a practical SEO audit covering metadata, URL structure, and keyword opportunities to strengthen organic visibility alongside active paid campaigns.</p><h4>What I Did</h4><p class="did">Keyword research, on-page fixes, Search Console monitoring, and competitor gap checks.</p></div>
+<div class="result"><p class="chip mono"><img src="assets/chip-seo.svg" width="8.69" height="14" alt=""><span>Placeholder: X% impression growth | X keywords indexed</span></p></div>
+</article>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <h2>Let's Work Together</h2>
+      <p class="lead">Looking for a digital marketer to manage your Meta Ads, scale Google Ads, or sharpen your SEO? Drop a message—I'd love to hear about your goals.</p>
+      <ul class="details">
+        <li><img src="assets/email.svg" width="18" height="18" alt=""><div><span class="mono label">EMAIL</span><a href="mailto:dhanushmurugan0105@gmail.com">dhanushmurugan0105@gmail.com</a></div></li>
+        <li><img src="assets/location.svg" width="18" height="18" alt=""><div><span class="mono label">LOCATION</span><span>Chennai, Tamil Nadu, India</span></div></li>
+        <li><img src="assets/social.svg" width="18" height="18" alt=""><div><span class="mono label">SOCIAL</span><p class="social"><a href="#" data-todo="linkedin">LinkedIn</a><a href="https://www.instagram.com/_dhanus.h__/" target="_blank" rel="noopener">Instagram (@_dhanus.h__)</a></p></div></li>
+      </ul>
+      <a class="btn" href="mailto:dhanushmurugan0105@gmail.com"><img src="assets/email-btn.svg" width="18" height="18" alt=""> Email Me</a>
+    </div>
+    <form id="contact-form">
+      <div class="row">
+        <label>Your Name<input name="name" autocomplete="name" placeholder="Enter your name" required></label>
+        <label>Email Address<input type="email" name="email" autocomplete="email" placeholder="you@company.com" required></label>
+      </div>
+      <label>What do you need help with?<select name="topic"><option>Meta Ads</option><option>Google Ads</option><option>SEO</option><option>Something else</option></select></label>
+      <label>Message<textarea name="message" rows="4" placeholder="Tell me about your business, target audience, or role..." required></textarea></label>
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <button class="btn" type="submit">Send Message <img src="assets/send.svg" width="18" height="18" alt=""></button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap bar">
+    <p>© 2026 Dhanush Murugan. All rights reserved.</p>
+    <p class="links"><a href="#" data-todo="linkedin">LinkedIn</a><a href="https://www.instagram.com/_dhanus.h__/" target="_blank" rel="noopener">Instagram</a></p>
+  </div>
+</footer>
+<script>
+// Mobile menu
+const btn=document.querySelector('.menu-btn'),nav=document.getElementById('nav');
+btn.addEventListener('click',()=>{btn.setAttribute('aria-expanded',nav.classList.toggle('open'))});
+nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
+
+// Contact form -> Google Apps Script web app (saves each lead to Google Sheets)
+const SHEET_ENDPOINT='https://script.google.com/macros/s/AKfycbxklV3GmPbDMeLPWNQEIJIJ-gxiASEh-RNARHOlpbJqU9MPg3dr3b2WLoFHwIH4ucwHoQ/exec';
+
+const form=document.getElementById('contact-form');
+const submitBtn=form.querySelector('button[type="submit"]');
+const statusEl=form.querySelector('.form-status');
+
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const d=new FormData(form);
+  const body=new URLSearchParams({
+    name:d.get('name')||'',
+    email:d.get('email')||'',
+    topic:d.get('topic')||'',
+    message:d.get('message')||'',
+    website:d.get('website')||''
+  });
+  submitBtn.disabled=true;
+  statusEl.className='form-status';
+  statusEl.textContent='Sending...';
+  try{
+    // Apps Script web apps don't return CORS headers, so use no-cors.
+    // The request still reaches the script and is saved to the Sheet.
+    await fetch(SHEET_ENDPOINT,{method:'POST',mode:'no-cors',body});
+    form.reset();
+    statusEl.textContent='Thanks! Your message has been sent.';
+  }catch(err){
+    statusEl.className='form-status error';
+    statusEl.textContent='Something went wrong. Please email me directly.';
+  }finally{
+    submitBtn.disabled=false;
+  }
+});
+</script>
+</body>
+</html>
